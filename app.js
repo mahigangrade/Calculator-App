@@ -329,6 +329,8 @@
         calc.toggleSign();
       } else if (button.dataset.action === 'percent') {
         calc.percent();
+      } else if (button.dataset.action === 'backspace') {
+        calc.backspace();
       } else if (button.dataset.action === 'equals') {
         calc.equals();
       }
@@ -359,6 +361,7 @@
         flashKey('[data-action="equals"]');
       } else if (key === 'Backspace') {
         calc.backspace();
+        flashKey('[data-action="backspace"]');
       } else if (key === 'Escape' || key === 'Delete') {
         calc.clear();
         flashKey('[data-action="clear"]');
